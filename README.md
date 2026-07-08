@@ -1,2 +1,2 @@
 # 11313800_Final_Year_Project
-Development of a web for Accommodation Registration in UG
+Development of a website for Accommodation Registration in UG
